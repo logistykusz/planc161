@@ -1,339 +1,339 @@
 {
-    "pobrano":  "2026-12-06T22:23:36+01:00",
-    "aktualizacjaPlanu":  "04.12.2026 14:21",
-    "grupa":  "C161",
-    "zajecia":  [
-                    {
-                        "dzien":  1,
-                        "tydzien":  "n",
-                        "od":  "8.15",
-                        "do":  "9.45",
-                        "tekst":  "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "p",
-                        "od":  "8.15",
-                        "do":  "9.45",
-                        "tekst":  "OCHRONA WŁASNOŚCI INTELEKTUALNEJ I PRZEMYSŁOWEJ (W)\ndr Jarosław Poteralski\ns. SIL 323 Cuk.8\ndaty zajęć: 12.10; 26.10; 09.11; 23.11.2026",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "n",
-                        "od":  "8.15",
-                        "do":  "9.45",
-                        "tekst":  "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (ĆW)",
-                        "prowadzacy":  "dr Agnieszka Pokorska",
-                        "sala":  "s. 047 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "p",
-                        "od":  "8.15",
-                        "do":  "9.45",
-                        "tekst":  "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (ĆW)",
-                        "prowadzacy":  "dr Agnieszka Pokorska",
-                        "sala":  "s. 047 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "n",
-                        "od":  "10.00",
-                        "do":  "11.30",
-                        "tekst":  "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "p",
-                        "od":  "10.00",
-                        "do":  "11.30",
-                        "tekst":  "INŻYNIERIA SYSTEMÓW I ANALIZA SYSTEMOWA (W)",
-                        "prowadzacy":  "dr inż. Marcin Mastalerz",
-                        "sala":  "s. SIL 324 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "n",
-                        "od":  "10.00",
-                        "do":  "11.30",
-                        "tekst":  "PODSTAWY ZARZĄDZANIA (ĆW)",
-                        "prowadzacy":  "dr Malwina Szarek",
-                        "sala":  "s. 034 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "p",
-                        "od":  "10.00",
-                        "do":  "11.30",
-                        "tekst":  "PODSTAWY ZARZĄDZANIA (W)",
-                        "prowadzacy":  "dr Malwina Szarek",
-                        "sala":  "s. 523 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  4,
-                        "tydzien":  "p",
-                        "od":  "10.00",
-                        "do":  "11.30",
-                        "tekst":  "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "n",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "PODSTAWY PROJEKTOWANIA UNIWERSALNEGO (K)",
-                        "prowadzacy":  "dr Natalia Sypion",
-                        "sala":  "s. 047 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "p",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "INŻYNIERIA SYSTEMÓW I ANALIZA SYSTEMOWA (ĆW)",
-                        "prowadzacy":  "dr inż. Marcin Mastalerz",
-                        "sala":  "s. SIL 324 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "n",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (W)",
-                        "prowadzacy":  "dr inż. Mariusz Sowa",
-                        "sala":  "s. 046 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "p",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (W)",
-                        "prowadzacy":  "dr inż. Mariusz Sowa",
-                        "sala":  "s. 046 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  3,
-                        "tydzien":  "n",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "MATEMATYKA (W)",
-                        "prowadzacy":  "dr inż. Tomasz Wiśniewski",
-                        "sala":  "s. 607 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  3,
-                        "tydzien":  "p",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "MATEMATYKA (W)",
-                        "prowadzacy":  "dr inż. Tomasz Wiśniewski",
-                        "sala":  "s. 607 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  4,
-                        "tydzien":  "n",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "SZKOLENIE Z OBRONY CYWILNEJ\n17.12.2026r.\nmiejsce: Aula WNS ul. Krakowska 71-79, Szczecin",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  4,
-                        "tydzien":  "p",
-                        "od":  "12.00",
-                        "do":  "13.30",
-                        "tekst":  "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
-                        "prowadzacy":  "",
-                        "sala":  "",
-                        "grupa":  ""
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "n",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "ELEMENTY PRAWA (K)",
-                        "prowadzacy":  "mgr Bartosz Brożyński",
-                        "sala":  "s. 507 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  1,
-                        "tydzien":  "p",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "ELEMENTY PRAWA (K)",
-                        "prowadzacy":  "mgr Bartosz Brożyński",
-                        "sala":  "s. 507 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "n",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "ŁADUNKOZNAWSTWO (ĆW)",
-                        "prowadzacy":  "mgr Paweł Miązek",
-                        "sala":  "s. 046 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "p",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "ŁADUNKOZNAWSTWO (ĆW)",
-                        "prowadzacy":  "mgr Paweł Miązek",
-                        "sala":  "s. 046 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  3,
-                        "tydzien":  "n",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "MATEMATYKA (ĆW)",
-                        "prowadzacy":  "dr inż. Tomasz Wiśniewski",
-                        "sala":  "s. 607 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  3,
-                        "tydzien":  "p",
-                        "od":  "13.45",
-                        "do":  "15.15",
-                        "tekst":  "MATEMATYKA (ĆW)",
-                        "prowadzacy":  "dr inż. Tomasz Wiśniewski",
-                        "sala":  "s. 607 Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "n",
-                        "od":  "15.30",
-                        "do":  "17.00",
-                        "tekst":  "TECHNOLOGIE INFORMATYCZNE (LB)",
-                        "prowadzacy":  "dr Olga Pilipczuk",
-                        "sala":  "s. SIL 126/127 lab. Cuk.8",
-                        "grupa":  "C161"
-                    },
-                    {
-                        "dzien":  2,
-                        "tydzien":  "p",
-                        "od":  "15.30",
-                        "do":  "17.00",
-                        "tekst":  "TECHNOLOGIE INFORMATYCZNE (LB)",
-                        "prowadzacy":  "dr Olga Pilipczuk",
-                        "sala":  "s. SIL 126/127 lab. Cuk.8",
-                        "grupa":  "C161"
-                    }
-                ],
-    "zmiany":  [
-                   {
-                       "data":  "2026-11-18T11:54:39",
-                       "tytul":  "C131, C171, C161, C132, M130-131- terminy warsztatów z dr Natalią Sypion z podstaw projektowania uniwersalnego",
-                       "tresc":  "Kampus Cukrowa:\nC131– 25.11.26, godz. 08.15-11.30, sala S0205/0206 na Mic. 64\nC171– 26.11.2026, godz. 10.00-13.30, sala S0205/0206 na Mic. 64\nC161– 10.12.26, godz.10.00-13.30, sala S0205/0206 na Mic. 64\nC132– 02.12.26, godz. 12.00-15.15, sala S0100 na Mic. 64\nKampus Mickiewicza:\nM130– 17.12.2026, godz.12.00-15.15, sala S0205/0206 na Mic. 64\nM131– 03.12.26, godz. 14.00-17.15, sala S0205/0206 na Mic. 64",
-                       "link":  "https://dos.usz.edu.pl/cukrowa/2026/11/c131-c171-c161-c132-m130-131-terminy-warsztatow-z-dr-natalia-sypion-z-podstaw-projektowania-uniwersalnego/"
-                   },
-                   {
-                       "data":  "2026-11-06T11:45:37",
-                       "tytul":  "GRUPA C161",
-                       "tresc":  "Dnia 18.11.2026 zostają odwołane zajęcia z dr inż. Tomaszem Wiśniewskim.\nTermin odrobienia zajęć: 16.11.2026 godz. 8:15 i 10:00 sala 109",
-                       "link":  "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c161-53/"
-                   },
-                   {
-                       "data":  "2026-10-28T10:22:32",
-                       "tytul":  "GRUPA C161 – ZMIANA W PLANIE",
-                       "tresc":  "Szanowni Studenci od listopada nastąpi zmiana w planie. Połączenie grup laboratoryjnych.",
-                       "link":  "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c161-zmiana-w-planie/"
-                   },
-                   {
-                       "data":  "2026-09-30T11:04:39",
-                       "tytul":  "GRUPA C161",
-                       "tresc":  "Dnia 14.10.2026 zostają odwołane zajęcia z dr inż. Tomaszem Wiśniewskim\nTermin odrobienia zajęć:\nwykład 15.10.2026 godz. 10:00 sala 607\nćwiczenia 15.10.2026 godz. 12:00 sala 607",
-                       "link":  "https://dos.usz.edu.pl/cukrowa/2026/09/grupa-c161-52/"
-                   },
-                   {
-                       "data":  "2026-09-28T11:35:48",
-                       "tytul":  "GRUPA C161, C132",
-                       "tresc":  "Dnia 05.10.2026 zostają odwołane zajęcia z dr Aleksandrą Werner.\nTermin odrobienia zostanie ustalony na kolejnych zajęciach.",
-                       "link":  "https://dos.usz.edu.pl/cukrowa/2026/09/grupa-c161-c132/"
-                   }
-               ],
-    "dos":  [
-                {
-                    "data":  "2026-11-24T12:18:00",
-                    "tytul":  "Mikołajkowa Akcja Zbiórki Krwi",
-                    "tresc":  "Drogie Studentki, Drodzy Studenci,\nzapraszamy Was do udziału w VII Mikołajkowej Akcji Zbiórki Krwi pod hasłem „Sprezentuj życie”. Oddając krew, możecie pomóc osobom, których zdrowie i życie zależą od jej dostępności.\nSpotykamy się we wtorek 1 grudnia 2026 r. w godz. 9:00–13:00 w sali N126 na Wydziale Ekonomii, Finansów i Zarządzania Uniwersytetu Szczecińskiego przy ul. Mickiewicza 64.\nAkcję organizuje Koło Naukowe Ekonomii „Aktywni Studenci”, a zbiórkę przeprowadzi Regionalne Centrum Krwiodawstwa i Krwiolecznictwa w Szczecinie.\nJeśli planujecie oddać krew, zjedzcie wcześniej lekki posiłek i zabierzcie ze sobą dowód osobisty lub paszport. Przypominamy też, że wszystkim dawcom przysługuje zwolnienie od zajęć i pracy w dniu oddania krwi i w dniu następnym.\nZaproście znajomych i dołączcie do nas. Do zobaczenia 1 grudnia!\nZ serdecznymi pozdrowieniami\nKoło Naukowe Ekonomii „Aktywni Studenci”",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/mikolajkowa-akcja-zbiorki-krwi-3/"
-                },
-                {
-                    "data":  "2026-11-23T13:48:00",
-                    "tytul":  "Warsztaty dobrostanu – zapisz się już dziś",
-                    "tresc":  "Drogie Studentki, Drodzy Studenci,\nzapraszamy Was do udziału w cyklu bezpłatnych warsztatów z dobrostanu w ramach programu All of US.\nPorozmawiamy o tym, co na studiach często odbiera energię – prokrastynacji, przebodźcowaniu, presji oceny, wypaleniu i stresie przed sesją – i o tym, jak sobie z nimi radzić.\nZapisz się: All of US – Mosty akademickie | Warsztaty dobrostanu – Wypełnij formularz\nProgram warsztatów:\n26.11.2026, godz. 15:00–17:00 – Przełamywanie paraliżu zadaniowego – psychologia prokrastynacji i odzyskiwanie sprawczości\n10.12.2026, godz. 16:00–18:00 – Ekologia głowy i zarządzanie energią – higiena pracy umysłowej w dobie przebodźcowania\n17.12.2026, godz. 16:00–18:00 – Syndrom oszusta i presja oceny – budowanie odporności psychicznej (resilience)\n13.01.2027, godz. 16:00–18:00 – Wypalenie studenckie (Student Burnout) i osobisty plan kryzysowy\n14.01.2027, godz. 16:00–18:00 – Układ nerwowy w trybie sesji – neurobiologia stresu i somatyczna samoregulacja\nWszystkie spotkania poprowadzi ekspertka Paulina Jagodzińska.\nDlaczego warto?\nTo praktyczne spotkania, z których wyniesiesz konkretne narzędzia – sposoby na zabranie się do pracy, dbanie o energię i radzenie sobie ze stresem. Przydadzą się już w tej sesji, a także później.\nGdzie?\nPiastów 40b, 70-237 Szczecin, sala 201 (Wydział Kultury Fizycznej i Zdrowia)\nMapa: https://maps.app.goo.gl/D71ikJmG3eB5nzKw7\nCo warto wiedzieć:\nudział jest bezpłatny,\nmożesz wybrać maksymalnie 3 z 5 warsztatów – te, które najbardziej odpowiadają Twoim potrzebom,\nwarsztaty odbywają się stacjonarnie – miejsce podamy wkrótce,\nliczba miejsc jest ograniczona – decyduje kolejność zgłoszeń!\npo wysłaniu formularza otrzymasz wiadomość z potwierdzeniem zakwalifikowania na wybrane terminy,\npierwszy warsztat już w ten czwartek, 26 listopada.\nWarsztaty są częścią programu „Zintegrowany program wsparcia dobrostanu, adaptacji i przeciwdziałania rezygnacji ze studiów. All of US”, realizowanego przez Biuro Aktywności i Rozwoju Studentów na zlecenie Ministra Nauki i Szkolnictwa Wyższego.\nJeśli przechodzisz teraz trudniejszy okres, nie czekaj na warsztaty – skorzystaj z bezpłatnych możliwości wsparcia psychologicznego studentów US: https://usz.edu.pl/wsparcie-psychologiczne-na-uniwersytecie-szczecinskim-2/\nPytania: allofus@usz.edu.pl\nDo zobaczenia na warsztatach!\nZespół All of US",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/warsztaty-dobrostanu-zapisz-sie-juz-dzis/"
-                },
-                {
-                    "data":  "2026-11-12T09:34:11",
-                    "tytul":  "Bezpłatne indywidualne konsultacje z ekspertami podczas Giełdy Pracy",
-                    "tresc":  "Masz pomysł na własny biznes, startup albo rozwiązanie, które chcesz rozwinąć? Podczas Giełdy Pracy będzie można skorzystać z bezpłatnych indywidualnych konsultacji z ekspertami z Zachodniopomorskiego Centrum Innowacji Sp. z o.o. oraz Klubu Innowatora. To przestrzeń na spokojną rozmowę o swoim pomyśle, zadanie pytań i skonsultowanie kolejnych kroków.\nData: 24 listopada 2026 r.\nGodzina: 10:00–13:00\nKonsultacje trwają 30 minut\nLiczba miejsc jest ograniczona, dlatego obowiązują wcześniejsze zapisy.\nFormularz zgłoszeniowy: LINK",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/bezplatne-indywidualne-konsultacje-z-ekspertami-podczas-gieldy-pracy/"
-                },
-                {
-                    "data":  "2026-11-10T11:01:17",
-                    "tytul":  "Giełda Pracy 2026 – zapisz się na warsztaty i rozwiń swoje kompetencje!",
-                    "tresc":  "Już 24 listopada 2026 r., podczas 23. edycji Giełdy Pracy, Akademickie Biuro Karier zaprasza studentów Uniwersytetu Szczecińskiego do udziału w dwóch bezpłatnych warsztatach. To doskonała okazja, aby zdobyć praktyczną wiedzę, rozwinąć przydatne kompetencje i przygotować się do wyzwań współczesnego rynku pracy.\nW programie znalazły się dwa spotkania o różnej tematyce – wybierz to, które najbardziej odpowiada Twoim potrzebom!\nOrganizacja zadań i czasu pracy – jak ustalać priorytety i działać skutecznie?\nGodzina: 10:00–12:00\nMiejsce: sala 108, Wydział Nauk Społecznych US, ul. Krakowska 71–79 w Szczecinie\nProwadzący: CSP Customer Services Polska\nJak pogodzić studia, pracę i życie prywatne, nie tracąc kontroli nad własnym czasem? Podczas warsztatu poznasz praktyczne sposoby planowania obowiązków, organizacji zadań i ustalania priorytetów.\nW programie m.in.:\nnarzędzia wspierające organizację czasu i zadań;\nrozróżnianie zadań pilnych i ważnych;\nMacierz Eisenhowera i jej praktyczne zastosowanie w organizacji obowiązków studenckich;\nćwiczenie praktyczne z elementami języka niemieckiego.\nDowiesz się, jak lepiej zarządzać codziennymi obowiązkami i rozwijać umiejętności przydatne zarówno podczas studiów, jak i w przyszłej pracy zawodowej.\nOrganizacja zadań i czasu pracy – jak ustalać priorytety i działać skutecznie? – Wypełnij formularz\nStudia, praca, Europa? – EURESowa gra planszowa\nGodzina: 12:00–14:00\nMiejsce: sala 108, Wydział Nauk Społecznych US, ul. Krakowska 71–79 w Szczecinie\nProwadzący: EURES Wrocław\nChcesz lepiej przygotować się do wejścia na polski i europejski rynek pracy? Weź udział w warsztacie w nieco innej odsłonie – zamiast tradycyjnego wykładu czeka na Ciebie angażująca gra planszowa!\n„EURESowa gra planszowa” to autorskie narzędzie zespołu EURES Dolny Śląsk, które poprzez zabawę i realistyczne sytuacje pomaga młodym osobom zdobywać wiedzę o rynku pracy i mobilności zawodowej.\nPodczas warsztatu:\nsprawdzisz się w sytuacjach związanych z poszukiwaniem pracy;\npoznasz możliwości zatrudnienia i rozwoju w krajach Unii Europejskiej;\ndowiesz się, jak bezpiecznie szukać pracy w Polsce i za granicą;\nnauczysz się świadomie planować swoją przyszłość zawodową;\nrozwiniesz umiejętności współpracy, komunikacji i podejmowania decyzji.\nTo świetna okazja, aby w praktyczny i ciekawy sposób poszerzyć wiedzę o możliwościach zawodowych w Europie!\n🚀🎲 STUDIA, PRACA, EUROPA? – Wypełnij formularz\nUdział w warsztatach jest bezpłatny. Liczba miejsc jest ograniczona – obowiązuje wcześniejsza rekrutacja za pośrednictwem formularzy zgłoszeniowych.\nNie zwlekaj – wybierz warsztat dla siebie i wykorzystaj Giełdę Pracy do zdobycia nowych umiejętności!\nDo zobaczenia 24 listopada na Wydziale Nauk Społecznych Uniwersytetu Szczecińskiego!",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/gielda-pracy-2026-zapisz-sie-na-warsztaty-i-rozwin-swoje-kompetencje/"
-                },
-                {
-                    "data":  "2026-11-09T12:55:17",
-                    "tytul":  "",
-                    "tresc":  "Twoja przyszłość zawodowa zaczyna się tutaj!\nWykorzystaj szansę, by już teraz nawiązać kontakt z pracodawcami. Aplikuj online na interesujące Cię stanowiska i umów się na rozmowę rekrutacyjną jeszcze przed rozpoczęciem Giełdy Pracy.\nPodczas wydarzenia będziesz mieć okazję poznać firmy z bliska, porozmawiać z ich przedstawicielami i dowiedzieć się, jakie możliwości rozwoju oferują kandydatom.\nWyślij aplikację online\nSpotkaj pracodawców twarzą w twarz\nZnajdź miejsce dla siebie na rynku pracy\nFirmy prowadzące rekrutację online:\nAmazon – sprawdź oferty \u003e\u003e\u003e\nFollow me! – sprawdź oferty \u003e\u003e\u003e\nFREJA Transport \u0026 Logistics Sp. z o.o. – sprawdź oferty \u003e\u003e\u003e\nGalan Logistics – sprawdź oferty \u003e\u003e\u003e\nRandstad Polska –sprawdź oferty \u003e\u003e\u003e\nUrząd Statystyczny w Szczecinie –sprawdź oferty \u003e\u003e\u003e\nWilhelmsen – sprawdź oferty \u003e\u003e\u003e\nZakład Wodociągów i Kanalizacji Sp. z o.o. w Szczecinie – sprawdź oferty \u003e\u003e\u003e\nNie zwlekaj – aplikuj już dziś 🙂",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/78252/"
-                },
-                {
-                    "data":  "2026-11-05T14:33:24",
-                    "tytul":  "Giełda pracy",
-                    "tresc":  "24 listopada 2026 r. w godzinach 9:30 – 14:30 Akademickie Biuro Karier Uniwersytetu Szczecińskiego zaprasza na 23. edycję Giełdy Pracy – jedno z największych wydarzeń łączących świat akademicki z rynkiem pracy. To wyjątkowy dzień, w którym uczelnia zamienia się w przestrzeń pełną rozmów, inspiracji i możliwości. Na uczestników czekają pracodawcy z różnych branż, warsztaty, debaty i rekrutacje – zarówno stacjonarnie, jak i online.\nGiełda Pracy to doskonała okazja, by dowiedzieć się, jak wygląda współczesny rynek pracy, poznać wymagania firm i zrobić pierwszy krok w stronę kariery, o której marzysz.\nTo idealna okazja, by:\n✅ poznać aktualne oferty pracy, praktyk i staży,\n✅ spotkać się z rekruterami i przedstawicielami firm,\n✅ dowiedzieć się, jak wygląda rynek pracy „od środka”,\n✅ znaleźć inspirację do rozwoju zawodowego.\nCo czeka na Ciebie podczas Giełdy Pracy?\nPrezentacje pracodawców (24 listopada, Wydział Nauk Społecznych ul. Krakowska 71-79)\nSpotkaj się bezpośrednio z przedstawicielami firm na stoiskach wystawców. To świetna szansa, by zapytać o proces rekrutacji, kulturę organizacyjną i możliwości rozwoju.\nRekrutacje online\nJuż przed Giełdą możesz zaaplikować na wybrane oferty i umówić się na rozmowę rekrutacyjną przez platformę JobTeaser. Dzięki temu na wydarzeniu porozmawiasz z rekruterami przygotowany i pewny swoich możliwości.\nBaza ofert pracy, praktyk i staży\nNa platformie JobTeaser znajdziesz aktualne ogłoszenia od firm uczestniczących w wydarzeniu. Możesz aplikować bezpośrednio, śledzić nowe oferty i korzystać z niej także po zakończeniu Giełdy Pracy.\nWarsztaty i szkolenia\nWeź udział w praktycznych zajęciach prowadzonych przez specjalistów. Dowiesz się, jak przygotować CV, jak dobrze wypaść na rozmowie kwalifikacyjnej i jak skutecznie planować swoją karierę.\nDebata „Co słychać na rynku pracy”\nPorozmawiajmy o tym, co dzieje się na rynku pracy! Eksperci i pracodawcy podzielą się swoimi doświadczeniami, a Ty poznasz trendy, które pomogą Ci lepiej przygotować się do wejścia w świat zawodowy.\nPodcast „Stacja Motywacja”\nPosłuchaj rozmów z przedstawicielami firm – dowiedz się, jak wygląda praca w różnych branżach i jakie umiejętności cenią pracodawcy. Podcast tworzymy wspólnie z NiUS Radiem.\nKatalog Wystawców online\nNa stronie wydarzenia znajdziesz Katalog Wystawców – opisy wszystkich firm biorących udział w Giełdzie Pracy z informacjami o działalności i kodami QR prowadzącymi do ich profili na JobTeaserze.\nSpotkania z doradcami zawodowymi\nZanim przyjdziesz na Giełdę Pracy, możesz spotkać się z doradcami z Akademickiego Biura Karier. Pomogą Ci przygotować dokumenty aplikacyjne, przeanalizować oferty i przygotować się do rozmowy rekrutacyjnej.\nDlaczego warto wziąć udział?\npoznasz pracodawców z różnych branż – od biznesu po administrację publiczną,\nzyskasz praktyczne wskazówki dotyczące kariery,\nnawiążesz kontakty, które mogą zaowocować pracą lub stażem,\nzdobędziesz motywację i pewność siebie na starcie zawodowym.\nNie przegap tej okazji – zaplanuj swój udział już dziś i rozpocznij swoją karierę z Giełdą Pracy!\nhttps://gieldapracy.usz.edu.pl/\nhttps://abk-usz.jobteaser.com/pl/events/056d75c8-999c-4f18-aff5-2d3640dbecac-23-edycja-giedy-pracy",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/gielda-pracy-5/"
-                },
-                {
-                    "data":  "2026-10-13T10:29:09",
-                    "tytul":  "#FunRunUS powraca! Kto poprowadzi kolej przez Szczecin City?",
-                    "tresc":  "27 października 2026 r. Akademickie Biuro Karier zaprasza studentów Uniwersytetu Szczecińskiego na VI edycję gry miejsko-integracyjnej #FunRunUS!\nZbierzcie 3-osobową kompanię, przygotujcie się na serię wyzwań i udowodnijcie, że to właśnie Wy macie kompetencje potrzebne, by podjąć się najważniejszego przedsięwzięcia w historii Szczecin City!\n🚂 Tegoroczna edycja: „Żelazny Szlak – kto poprowadzi kolej przez Szczecin City?”\nSzczecin City to ostatni boomtown nad Wielką Rzeką. Do miasta ściągają poszukiwacze szczęścia, odkąd rozeszła się wieść o złotych żyłach ukrytych gdzieś pod miastem.\nAle nawet największe skarby niewiele znaczą, jeśli nie ma jak ich wywieźć.\nSzczecin City potrzebuje żelaznej kolei.\nKomisja kolejowa jest gotowa dać zielone światło dla inwestycji. Najpierw jednak musi przekonać się, czy w mieście są kompanie, które potrafią sprostać tak wielkiemu wyzwaniu. Potrzebni są ludzie, którzy potrafią współpracować, logicznie myśleć, podejmować trafne decyzje pod presją czasu, wykazać się kreatywnością, wiedzą, sprytem i zręcznością.\nI właśnie po to zjeżdżacie do Szczecin City!\nWasze kompanie ruszą na trasę, odwiedzając kolejne przybytki i mierząc się z czekającymi tam zadaniami. Każde wyzwanie sprawdzi inne umiejętności, a wszystkie razem pokażą komisji, kto ma kompetencje, determinację i zgrany zespół potrzebny do zbudowania Żelaznego Szlaku.\n🐍 Ale uważajcie! Nie wszyscy grają po tej samej stronie…\nPo ulicach Szczecin City krąży Banda Grzechotnika. Co więcej, jedna z kompanii biorących udział w grze potajemnie działa na jej rzecz.\nPodczas wykonywania zadań będziecie zdobywać kolejne wskazówki. Jeśli dobrze połączycie fakty, być może uda Wam się odkryć, kto naprawdę stoi po stronie bandytów.\nLiczyć się będą nie tylko szybkość i sprawność, ale także spostrzegawczość, krytyczne myślenie i umiejętność wyciągania wniosków.\n🔐 Wielki finał. Tutaj rozstrzygnie się wszystko!\nTrzy najszybsze kompanie, które wykonają wszystkie zadania i dotrą do końca Żelaznego Szlaku, zmierzą się w decydującym starciu.\nKompania, która jako pierwsza otworzy sejf zdobędzie prawo do nadzorowania budowy żelaznej kolei.\n🏆 Jest o co walczyć! Na członków kompanii, które staną na podium, czekają nagrody pieniężne, a dla pozostałych drobne upominki.\n🔥 Zbierzcie ekipę. Sprawdźcie swoje kompetencje. Wejdźcie do gry. Zapisy do 19 października 2026 r. Przez formularz: LINK\nSzczecin City czeka. Żelazny Szlak sam się nie zbuduje!\nRegulamin Gry miejsko integracyjne FUN RUN VI edycja\nZałączniki zgody i informacja o przetwarzaniu",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/10/funrunus-powraca-kto-poprowadzi-kolej-przez-szczecin-city/"
-                },
-                {
-                    "data":  "2026-09-30T09:27:53",
-                    "tytul":  "Obowiązkowy test poziomujący z języka obcego dla studentów 1 roku",
-                    "tresc":  "Obowiązkowy Test poziomujący z języka obcego w roku 2026 – 2027\ndla\nstudentów 1szego roku I stopnia i jednolitych studiów magisterskich\nstacjonarnych i niestacjonarnych\nTest jest dostępny pod adresem internetowym w okresie:\nhttps://bit.ly/ACKJ-TP21\nod 01.10.2026 do 31.12.2026\n*test poziomujący nie dotyczy studentów I roku II stopnia studiów stacjonarnych i niestacjonarnych\nLektoraty z języków obcych:\nna studiach stacjonarnych i niestacjonarnych I stopnia są prowadzone od drugiego roku studiów od poziomu B1 do poziomu B2,\nna studiach stacjonarnych i niestacjonarnych jednolitych studiów magisterskich są prowadzone od drugiego roku studiów od poziomu B1 do poziomu B2+.\nKażdy student I roku studiów powinien zweryfikować swój poziom biegłości językowej wykonując Test Poziomujący (Diagnostyczny) online za pomocą swojego indywidualnego konta uniwersyteckiego logując się na link poniżej.\nPRZYDATNE INFORMACJE O TEŚCIE:https://e-studia.usz.edu.pl/course/view.php?id=62",
-                    "link":  "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/09/obowiazkowy-test-poziomujacy-z-jezyka-obcego-dla-studentow-1-roku/"
-                }
-            ]
+  "pobrano": "2026-12-06T22:48:08+01:00",
+  "aktualizacjaPlanu": "04.12.2026 14:21",
+  "grupa": "C161",
+  "zajecia": [
+    {
+      "dzien": 1,
+      "tydzien": "n",
+      "od": "8.15",
+      "do": "9.45",
+      "tekst": "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 1,
+      "tydzien": "p",
+      "od": "8.15",
+      "do": "9.45",
+      "tekst": "OCHRONA WŁASNOŚCI INTELEKTUALNEJ I PRZEMYSŁOWEJ (W)\ndr Jarosław Poteralski\ns. SIL 323 Cuk.8\ndaty zajęć: 12.10; 26.10; 09.11; 23.11.2026",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 2,
+      "tydzien": "n",
+      "od": "8.15",
+      "do": "9.45",
+      "tekst": "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (ĆW)",
+      "prowadzacy": "dr Agnieszka Pokorska",
+      "sala": "s. 047 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "p",
+      "od": "8.15",
+      "do": "9.45",
+      "tekst": "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (ĆW)",
+      "prowadzacy": "dr Agnieszka Pokorska",
+      "sala": "s. 047 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 1,
+      "tydzien": "n",
+      "od": "10.00",
+      "do": "11.30",
+      "tekst": "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 1,
+      "tydzien": "p",
+      "od": "10.00",
+      "do": "11.30",
+      "tekst": "INŻYNIERIA SYSTEMÓW I ANALIZA SYSTEMOWA (W)",
+      "prowadzacy": "dr inż. Marcin Mastalerz",
+      "sala": "s. SIL 324 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "n",
+      "od": "10.00",
+      "do": "11.30",
+      "tekst": "PODSTAWY ZARZĄDZANIA (ĆW)",
+      "prowadzacy": "dr Malwina Szarek",
+      "sala": "s. 034 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "p",
+      "od": "10.00",
+      "do": "11.30",
+      "tekst": "PODSTAWY ZARZĄDZANIA (W)",
+      "prowadzacy": "dr Malwina Szarek",
+      "sala": "s. 523 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 4,
+      "tydzien": "p",
+      "od": "10.00",
+      "do": "11.30",
+      "tekst": "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 1,
+      "tydzien": "n",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "PODSTAWY PROJEKTOWANIA UNIWERSALNEGO (K)",
+      "prowadzacy": "dr Natalia Sypion",
+      "sala": "s. 047 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 1,
+      "tydzien": "p",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "INŻYNIERIA SYSTEMÓW I ANALIZA SYSTEMOWA (ĆW)",
+      "prowadzacy": "dr inż. Marcin Mastalerz",
+      "sala": "s. SIL 324 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "n",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (W)",
+      "prowadzacy": "dr inż. Mariusz Sowa",
+      "sala": "s. 046 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "p",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "LOGISTYKA I ZARZĄDZANIE ŁAŃCUCHEM DOSTAW (W)",
+      "prowadzacy": "dr inż. Mariusz Sowa",
+      "sala": "s. 046 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 3,
+      "tydzien": "n",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "MATEMATYKA (W)",
+      "prowadzacy": "dr inż. Tomasz Wiśniewski",
+      "sala": "s. 607 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 3,
+      "tydzien": "p",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "MATEMATYKA (W)",
+      "prowadzacy": "dr inż. Tomasz Wiśniewski",
+      "sala": "s. 607 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 4,
+      "tydzien": "n",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "SZKOLENIE Z OBRONY CYWILNEJ\n17.12.2026r.\nmiejsce: Aula WNS ul. Krakowska 71-79, Szczecin",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 4,
+      "tydzien": "p",
+      "od": "12.00",
+      "do": "13.30",
+      "tekst": "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
+      "prowadzacy": "",
+      "sala": "",
+      "grupa": ""
+    },
+    {
+      "dzien": 1,
+      "tydzien": "n",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "ELEMENTY PRAWA (K)",
+      "prowadzacy": "mgr Bartosz Brożyński",
+      "sala": "s. 507 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 1,
+      "tydzien": "p",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "ELEMENTY PRAWA (K)",
+      "prowadzacy": "mgr Bartosz Brożyński",
+      "sala": "s. 507 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "n",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "ŁADUNKOZNAWSTWO (ĆW)",
+      "prowadzacy": "mgr Paweł Miązek",
+      "sala": "s. 046 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "p",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "ŁADUNKOZNAWSTWO (ĆW)",
+      "prowadzacy": "mgr Paweł Miązek",
+      "sala": "s. 046 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 3,
+      "tydzien": "n",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "MATEMATYKA (ĆW)",
+      "prowadzacy": "dr inż. Tomasz Wiśniewski",
+      "sala": "s. 607 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 3,
+      "tydzien": "p",
+      "od": "13.45",
+      "do": "15.15",
+      "tekst": "MATEMATYKA (ĆW)",
+      "prowadzacy": "dr inż. Tomasz Wiśniewski",
+      "sala": "s. 607 Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "n",
+      "od": "15.30",
+      "do": "17.00",
+      "tekst": "TECHNOLOGIE INFORMATYCZNE (LB)",
+      "prowadzacy": "dr Olga Pilipczuk",
+      "sala": "s. SIL 126/127 lab. Cuk.8",
+      "grupa": "C161"
+    },
+    {
+      "dzien": 2,
+      "tydzien": "p",
+      "od": "15.30",
+      "do": "17.00",
+      "tekst": "TECHNOLOGIE INFORMATYCZNE (LB)",
+      "prowadzacy": "dr Olga Pilipczuk",
+      "sala": "s. SIL 126/127 lab. Cuk.8",
+      "grupa": "C161"
+    }
+  ],
+  "zmiany": [
+    {
+      "data": "2026-11-18T11:54:39",
+      "tytul": "C131, C171, C161, C132, M130-131- terminy warsztatów z dr Natalią Sypion z podstaw projektowania uniwersalnego",
+      "tresc": "Kampus Cukrowa:\nC131– 25.11.26, godz. 08.15-11.30, sala S0205/0206 na Mic. 64\nC171– 26.11.2026, godz. 10.00-13.30, sala S0205/0206 na Mic. 64\nC161– 10.12.26, godz.10.00-13.30, sala S0205/0206 na Mic. 64\nC132– 02.12.26, godz. 12.00-15.15, sala S0100 na Mic. 64\nKampus Mickiewicza:\nM130– 17.12.2026, godz.12.00-15.15, sala S0205/0206 na Mic. 64\nM131– 03.12.26, godz. 14.00-17.15, sala S0205/0206 na Mic. 64",
+      "link": "https://dos.usz.edu.pl/cukrowa/2026/11/c131-c171-c161-c132-m130-131-terminy-warsztatow-z-dr-natalia-sypion-z-podstaw-projektowania-uniwersalnego/"
+    },
+    {
+      "data": "2026-11-06T11:45:37",
+      "tytul": "GRUPA C161",
+      "tresc": "Dnia 18.11.2026 zostają odwołane zajęcia z dr inż. Tomaszem Wiśniewskim.\nTermin odrobienia zajęć: 16.11.2026 godz. 8:15 i 10:00 sala 109",
+      "link": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c161-53/"
+    },
+    {
+      "data": "2026-10-28T10:22:32",
+      "tytul": "GRUPA C161 – ZMIANA W PLANIE",
+      "tresc": "Szanowni Studenci od listopada nastąpi zmiana w planie. Połączenie grup laboratoryjnych.",
+      "link": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c161-zmiana-w-planie/"
+    },
+    {
+      "data": "2026-09-30T11:04:39",
+      "tytul": "GRUPA C161",
+      "tresc": "Dnia 14.10.2026 zostają odwołane zajęcia z dr inż. Tomaszem Wiśniewskim\nTermin odrobienia zajęć:\nwykład 15.10.2026 godz. 10:00 sala 607\nćwiczenia 15.10.2026 godz. 12:00 sala 607",
+      "link": "https://dos.usz.edu.pl/cukrowa/2026/09/grupa-c161-52/"
+    },
+    {
+      "data": "2026-09-28T11:35:48",
+      "tytul": "GRUPA C161, C132",
+      "tresc": "Dnia 05.10.2026 zostają odwołane zajęcia z dr Aleksandrą Werner.\nTermin odrobienia zostanie ustalony na kolejnych zajęciach.",
+      "link": "https://dos.usz.edu.pl/cukrowa/2026/09/grupa-c161-c132/"
+    }
+  ],
+  "dos": [
+    {
+      "data": "2026-11-24T12:18:00",
+      "tytul": "Mikołajkowa Akcja Zbiórki Krwi",
+      "tresc": "Drogie Studentki, Drodzy Studenci,\nzapraszamy Was do udziału w VII Mikołajkowej Akcji Zbiórki Krwi pod hasłem „Sprezentuj życie”. Oddając krew, możecie pomóc osobom, których zdrowie i życie zależą od jej dostępności.\nSpotykamy się we wtorek 1 grudnia 2026 r. w godz. 9:00–13:00 w sali N126 na Wydziale Ekonomii, Finansów i Zarządzania Uniwersytetu Szczecińskiego przy ul. Mickiewicza 64.\nAkcję organizuje Koło Naukowe Ekonomii „Aktywni Studenci”, a zbiórkę przeprowadzi Regionalne Centrum Krwiodawstwa i Krwiolecznictwa w Szczecinie.\nJeśli planujecie oddać krew, zjedzcie wcześniej lekki posiłek i zabierzcie ze sobą dowód osobisty lub paszport. Przypominamy też, że wszystkim dawcom przysługuje zwolnienie od zajęć i pracy w dniu oddania krwi i w dniu następnym.\nZaproście znajomych i dołączcie do nas. Do zobaczenia 1 grudnia!\nZ serdecznymi pozdrowieniami\nKoło Naukowe Ekonomii „Aktywni Studenci”",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/mikolajkowa-akcja-zbiorki-krwi-3/"
+    },
+    {
+      "data": "2026-11-23T13:48:00",
+      "tytul": "Warsztaty dobrostanu – zapisz się już dziś",
+      "tresc": "Drogie Studentki, Drodzy Studenci,\nzapraszamy Was do udziału w cyklu bezpłatnych warsztatów z dobrostanu w ramach programu All of US.\nPorozmawiamy o tym, co na studiach często odbiera energię – prokrastynacji, przebodźcowaniu, presji oceny, wypaleniu i stresie przed sesją – i o tym, jak sobie z nimi radzić.\nZapisz się: All of US – Mosty akademickie | Warsztaty dobrostanu – Wypełnij formularz\nProgram warsztatów:\n26.11.2026, godz. 15:00–17:00 – Przełamywanie paraliżu zadaniowego – psychologia prokrastynacji i odzyskiwanie sprawczości\n10.12.2026, godz. 16:00–18:00 – Ekologia głowy i zarządzanie energią – higiena pracy umysłowej w dobie przebodźcowania\n17.12.2026, godz. 16:00–18:00 – Syndrom oszusta i presja oceny – budowanie odporności psychicznej (resilience)\n13.01.2027, godz. 16:00–18:00 – Wypalenie studenckie (Student Burnout) i osobisty plan kryzysowy\n14.01.2027, godz. 16:00–18:00 – Układ nerwowy w trybie sesji – neurobiologia stresu i somatyczna samoregulacja\nWszystkie spotkania poprowadzi ekspertka Paulina Jagodzińska.\nDlaczego warto?\nTo praktyczne spotkania, z których wyniesiesz konkretne narzędzia – sposoby na zabranie się do pracy, dbanie o energię i radzenie sobie ze stresem. Przydadzą się już w tej sesji, a także później.\nGdzie?\nPiastów 40b, 70-237 Szczecin, sala 201 (Wydział Kultury Fizycznej i Zdrowia)\nMapa: https://maps.app.goo.gl/D71ikJmG3eB5nzKw7\nCo warto wiedzieć:\nudział jest bezpłatny,\nmożesz wybrać maksymalnie 3 z 5 warsztatów – te, które najbardziej odpowiadają Twoim potrzebom,\nwarsztaty odbywają się stacjonarnie – miejsce podamy wkrótce,\nliczba miejsc jest ograniczona – decyduje kolejność zgłoszeń!\npo wysłaniu formularza otrzymasz wiadomość z potwierdzeniem zakwalifikowania na wybrane terminy,\npierwszy warsztat już w ten czwartek, 26 listopada.\nWarsztaty są częścią programu „Zintegrowany program wsparcia dobrostanu, adaptacji i przeciwdziałania rezygnacji ze studiów. All of US”, realizowanego przez Biuro Aktywności i Rozwoju Studentów na zlecenie Ministra Nauki i Szkolnictwa Wyższego.\nJeśli przechodzisz teraz trudniejszy okres, nie czekaj na warsztaty – skorzystaj z bezpłatnych możliwości wsparcia psychologicznego studentów US: https://usz.edu.pl/wsparcie-psychologiczne-na-uniwersytecie-szczecinskim-2/\nPytania: allofus@usz.edu.pl\nDo zobaczenia na warsztatach!\nZespół All of US",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/warsztaty-dobrostanu-zapisz-sie-juz-dzis/"
+    },
+    {
+      "data": "2026-11-12T09:34:11",
+      "tytul": "Bezpłatne indywidualne konsultacje z ekspertami podczas Giełdy Pracy",
+      "tresc": "Masz pomysł na własny biznes, startup albo rozwiązanie, które chcesz rozwinąć? Podczas Giełdy Pracy będzie można skorzystać z bezpłatnych indywidualnych konsultacji z ekspertami z Zachodniopomorskiego Centrum Innowacji Sp. z o.o. oraz Klubu Innowatora. To przestrzeń na spokojną rozmowę o swoim pomyśle, zadanie pytań i skonsultowanie kolejnych kroków.\nData: 24 listopada 2026 r.\nGodzina: 10:00–13:00\nKonsultacje trwają 30 minut\nLiczba miejsc jest ograniczona, dlatego obowiązują wcześniejsze zapisy.\nFormularz zgłoszeniowy: LINK",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/bezplatne-indywidualne-konsultacje-z-ekspertami-podczas-gieldy-pracy/"
+    },
+    {
+      "data": "2026-11-10T11:01:17",
+      "tytul": "Giełda Pracy 2026 – zapisz się na warsztaty i rozwiń swoje kompetencje!",
+      "tresc": "Już 24 listopada 2026 r., podczas 23. edycji Giełdy Pracy, Akademickie Biuro Karier zaprasza studentów Uniwersytetu Szczecińskiego do udziału w dwóch bezpłatnych warsztatach. To doskonała okazja, aby zdobyć praktyczną wiedzę, rozwinąć przydatne kompetencje i przygotować się do wyzwań współczesnego rynku pracy.\nW programie znalazły się dwa spotkania o różnej tematyce – wybierz to, które najbardziej odpowiada Twoim potrzebom!\nOrganizacja zadań i czasu pracy – jak ustalać priorytety i działać skutecznie?\nGodzina: 10:00–12:00\nMiejsce: sala 108, Wydział Nauk Społecznych US, ul. Krakowska 71–79 w Szczecinie\nProwadzący: CSP Customer Services Polska\nJak pogodzić studia, pracę i życie prywatne, nie tracąc kontroli nad własnym czasem? Podczas warsztatu poznasz praktyczne sposoby planowania obowiązków, organizacji zadań i ustalania priorytetów.\nW programie m.in.:\nnarzędzia wspierające organizację czasu i zadań;\nrozróżnianie zadań pilnych i ważnych;\nMacierz Eisenhowera i jej praktyczne zastosowanie w organizacji obowiązków studenckich;\nćwiczenie praktyczne z elementami języka niemieckiego.\nDowiesz się, jak lepiej zarządzać codziennymi obowiązkami i rozwijać umiejętności przydatne zarówno podczas studiów, jak i w przyszłej pracy zawodowej.\nOrganizacja zadań i czasu pracy – jak ustalać priorytety i działać skutecznie? – Wypełnij formularz\nStudia, praca, Europa? – EURESowa gra planszowa\nGodzina: 12:00–14:00\nMiejsce: sala 108, Wydział Nauk Społecznych US, ul. Krakowska 71–79 w Szczecinie\nProwadzący: EURES Wrocław\nChcesz lepiej przygotować się do wejścia na polski i europejski rynek pracy? Weź udział w warsztacie w nieco innej odsłonie – zamiast tradycyjnego wykładu czeka na Ciebie angażująca gra planszowa!\n„EURESowa gra planszowa” to autorskie narzędzie zespołu EURES Dolny Śląsk, które poprzez zabawę i realistyczne sytuacje pomaga młodym osobom zdobywać wiedzę o rynku pracy i mobilności zawodowej.\nPodczas warsztatu:\nsprawdzisz się w sytuacjach związanych z poszukiwaniem pracy;\npoznasz możliwości zatrudnienia i rozwoju w krajach Unii Europejskiej;\ndowiesz się, jak bezpiecznie szukać pracy w Polsce i za granicą;\nnauczysz się świadomie planować swoją przyszłość zawodową;\nrozwiniesz umiejętności współpracy, komunikacji i podejmowania decyzji.\nTo świetna okazja, aby w praktyczny i ciekawy sposób poszerzyć wiedzę o możliwościach zawodowych w Europie!\n🚀🎲 STUDIA, PRACA, EUROPA? – Wypełnij formularz\nUdział w warsztatach jest bezpłatny. Liczba miejsc jest ograniczona – obowiązuje wcześniejsza rekrutacja za pośrednictwem formularzy zgłoszeniowych.\nNie zwlekaj – wybierz warsztat dla siebie i wykorzystaj Giełdę Pracy do zdobycia nowych umiejętności!\nDo zobaczenia 24 listopada na Wydziale Nauk Społecznych Uniwersytetu Szczecińskiego!",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/gielda-pracy-2026-zapisz-sie-na-warsztaty-i-rozwin-swoje-kompetencje/"
+    },
+    {
+      "data": "2026-11-09T12:55:17",
+      "tytul": "",
+      "tresc": "Twoja przyszłość zawodowa zaczyna się tutaj!\nWykorzystaj szansę, by już teraz nawiązać kontakt z pracodawcami. Aplikuj online na interesujące Cię stanowiska i umów się na rozmowę rekrutacyjną jeszcze przed rozpoczęciem Giełdy Pracy.\nPodczas wydarzenia będziesz mieć okazję poznać firmy z bliska, porozmawiać z ich przedstawicielami i dowiedzieć się, jakie możliwości rozwoju oferują kandydatom.\nWyślij aplikację online\nSpotkaj pracodawców twarzą w twarz\nZnajdź miejsce dla siebie na rynku pracy\nFirmy prowadzące rekrutację online:\nAmazon – sprawdź oferty >>>\nFollow me! – sprawdź oferty >>>\nFREJA Transport & Logistics Sp. z o.o. – sprawdź oferty >>>\nGalan Logistics – sprawdź oferty >>>\nRandstad Polska –sprawdź oferty >>>\nUrząd Statystyczny w Szczecinie –sprawdź oferty >>>\nWilhelmsen – sprawdź oferty >>>\nZakład Wodociągów i Kanalizacji Sp. z o.o. w Szczecinie – sprawdź oferty >>>\nNie zwlekaj – aplikuj już dziś 🙂",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/78252/"
+    },
+    {
+      "data": "2026-11-05T14:33:24",
+      "tytul": "Giełda pracy",
+      "tresc": "24 listopada 2026 r. w godzinach 9:30 – 14:30 Akademickie Biuro Karier Uniwersytetu Szczecińskiego zaprasza na 23. edycję Giełdy Pracy – jedno z największych wydarzeń łączących świat akademicki z rynkiem pracy. To wyjątkowy dzień, w którym uczelnia zamienia się w przestrzeń pełną rozmów, inspiracji i możliwości. Na uczestników czekają pracodawcy z różnych branż, warsztaty, debaty i rekrutacje – zarówno stacjonarnie, jak i online.\nGiełda Pracy to doskonała okazja, by dowiedzieć się, jak wygląda współczesny rynek pracy, poznać wymagania firm i zrobić pierwszy krok w stronę kariery, o której marzysz.\nTo idealna okazja, by:\n✅ poznać aktualne oferty pracy, praktyk i staży,\n✅ spotkać się z rekruterami i przedstawicielami firm,\n✅ dowiedzieć się, jak wygląda rynek pracy „od środka”,\n✅ znaleźć inspirację do rozwoju zawodowego.\nCo czeka na Ciebie podczas Giełdy Pracy?\nPrezentacje pracodawców (24 listopada, Wydział Nauk Społecznych ul. Krakowska 71-79)\nSpotkaj się bezpośrednio z przedstawicielami firm na stoiskach wystawców. To świetna szansa, by zapytać o proces rekrutacji, kulturę organizacyjną i możliwości rozwoju.\nRekrutacje online\nJuż przed Giełdą możesz zaaplikować na wybrane oferty i umówić się na rozmowę rekrutacyjną przez platformę JobTeaser. Dzięki temu na wydarzeniu porozmawiasz z rekruterami przygotowany i pewny swoich możliwości.\nBaza ofert pracy, praktyk i staży\nNa platformie JobTeaser znajdziesz aktualne ogłoszenia od firm uczestniczących w wydarzeniu. Możesz aplikować bezpośrednio, śledzić nowe oferty i korzystać z niej także po zakończeniu Giełdy Pracy.\nWarsztaty i szkolenia\nWeź udział w praktycznych zajęciach prowadzonych przez specjalistów. Dowiesz się, jak przygotować CV, jak dobrze wypaść na rozmowie kwalifikacyjnej i jak skutecznie planować swoją karierę.\nDebata „Co słychać na rynku pracy”\nPorozmawiajmy o tym, co dzieje się na rynku pracy! Eksperci i pracodawcy podzielą się swoimi doświadczeniami, a Ty poznasz trendy, które pomogą Ci lepiej przygotować się do wejścia w świat zawodowy.\nPodcast „Stacja Motywacja”\nPosłuchaj rozmów z przedstawicielami firm – dowiedz się, jak wygląda praca w różnych branżach i jakie umiejętności cenią pracodawcy. Podcast tworzymy wspólnie z NiUS Radiem.\nKatalog Wystawców online\nNa stronie wydarzenia znajdziesz Katalog Wystawców – opisy wszystkich firm biorących udział w Giełdzie Pracy z informacjami o działalności i kodami QR prowadzącymi do ich profili na JobTeaserze.\nSpotkania z doradcami zawodowymi\nZanim przyjdziesz na Giełdę Pracy, możesz spotkać się z doradcami z Akademickiego Biura Karier. Pomogą Ci przygotować dokumenty aplikacyjne, przeanalizować oferty i przygotować się do rozmowy rekrutacyjnej.\nDlaczego warto wziąć udział?\npoznasz pracodawców z różnych branż – od biznesu po administrację publiczną,\nzyskasz praktyczne wskazówki dotyczące kariery,\nnawiążesz kontakty, które mogą zaowocować pracą lub stażem,\nzdobędziesz motywację i pewność siebie na starcie zawodowym.\nNie przegap tej okazji – zaplanuj swój udział już dziś i rozpocznij swoją karierę z Giełdą Pracy!\nhttps://gieldapracy.usz.edu.pl/\nhttps://abk-usz.jobteaser.com/pl/events/056d75c8-999c-4f18-aff5-2d3640dbecac-23-edycja-giedy-pracy",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/11/gielda-pracy-5/"
+    },
+    {
+      "data": "2026-10-13T10:29:09",
+      "tytul": "#FunRunUS powraca! Kto poprowadzi kolej przez Szczecin City?",
+      "tresc": "27 października 2026 r. Akademickie Biuro Karier zaprasza studentów Uniwersytetu Szczecińskiego na VI edycję gry miejsko-integracyjnej #FunRunUS!\nZbierzcie 3-osobową kompanię, przygotujcie się na serię wyzwań i udowodnijcie, że to właśnie Wy macie kompetencje potrzebne, by podjąć się najważniejszego przedsięwzięcia w historii Szczecin City!\n🚂 Tegoroczna edycja: „Żelazny Szlak – kto poprowadzi kolej przez Szczecin City?”\nSzczecin City to ostatni boomtown nad Wielką Rzeką. Do miasta ściągają poszukiwacze szczęścia, odkąd rozeszła się wieść o złotych żyłach ukrytych gdzieś pod miastem.\nAle nawet największe skarby niewiele znaczą, jeśli nie ma jak ich wywieźć.\nSzczecin City potrzebuje żelaznej kolei.\nKomisja kolejowa jest gotowa dać zielone światło dla inwestycji. Najpierw jednak musi przekonać się, czy w mieście są kompanie, które potrafią sprostać tak wielkiemu wyzwaniu. Potrzebni są ludzie, którzy potrafią współpracować, logicznie myśleć, podejmować trafne decyzje pod presją czasu, wykazać się kreatywnością, wiedzą, sprytem i zręcznością.\nI właśnie po to zjeżdżacie do Szczecin City!\nWasze kompanie ruszą na trasę, odwiedzając kolejne przybytki i mierząc się z czekającymi tam zadaniami. Każde wyzwanie sprawdzi inne umiejętności, a wszystkie razem pokażą komisji, kto ma kompetencje, determinację i zgrany zespół potrzebny do zbudowania Żelaznego Szlaku.\n🐍 Ale uważajcie! Nie wszyscy grają po tej samej stronie…\nPo ulicach Szczecin City krąży Banda Grzechotnika. Co więcej, jedna z kompanii biorących udział w grze potajemnie działa na jej rzecz.\nPodczas wykonywania zadań będziecie zdobywać kolejne wskazówki. Jeśli dobrze połączycie fakty, być może uda Wam się odkryć, kto naprawdę stoi po stronie bandytów.\nLiczyć się będą nie tylko szybkość i sprawność, ale także spostrzegawczość, krytyczne myślenie i umiejętność wyciągania wniosków.\n🔐 Wielki finał. Tutaj rozstrzygnie się wszystko!\nTrzy najszybsze kompanie, które wykonają wszystkie zadania i dotrą do końca Żelaznego Szlaku, zmierzą się w decydującym starciu.\nKompania, która jako pierwsza otworzy sejf zdobędzie prawo do nadzorowania budowy żelaznej kolei.\n🏆 Jest o co walczyć! Na członków kompanii, które staną na podium, czekają nagrody pieniężne, a dla pozostałych drobne upominki.\n🔥 Zbierzcie ekipę. Sprawdźcie swoje kompetencje. Wejdźcie do gry. Zapisy do 19 października 2026 r. Przez formularz: LINK\nSzczecin City czeka. Żelazny Szlak sam się nie zbuduje!\nRegulamin Gry miejsko integracyjne FUN RUN VI edycja\nZałączniki zgody i informacja o przetwarzaniu",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/10/funrunus-powraca-kto-poprowadzi-kolej-przez-szczecin-city/"
+    },
+    {
+      "data": "2026-09-30T09:27:53",
+      "tytul": "Obowiązkowy test poziomujący z języka obcego dla studentów 1 roku",
+      "tresc": "Obowiązkowy Test poziomujący z języka obcego w roku 2026 – 2027\ndla\nstudentów 1szego roku I stopnia i jednolitych studiów magisterskich\nstacjonarnych i niestacjonarnych\nTest jest dostępny pod adresem internetowym w okresie:\nhttps://bit.ly/ACKJ-TP21\nod 01.10.2026 do 31.12.2026\n*test poziomujący nie dotyczy studentów I roku II stopnia studiów stacjonarnych i niestacjonarnych\nLektoraty z języków obcych:\nna studiach stacjonarnych i niestacjonarnych I stopnia są prowadzone od drugiego roku studiów od poziomu B1 do poziomu B2,\nna studiach stacjonarnych i niestacjonarnych jednolitych studiów magisterskich są prowadzone od drugiego roku studiów od poziomu B1 do poziomu B2+.\nKażdy student I roku studiów powinien zweryfikować swój poziom biegłości językowej wykonując Test Poziomujący (Diagnostyczny) online za pomocą swojego indywidualnego konta uniwersyteckiego logując się na link poniżej.\nPRZYDATNE INFORMACJE O TEŚCIE:https://e-studia.usz.edu.pl/course/view.php?id=62",
+      "link": "https://dos.usz.edu.pl/cukrowa/ogloszenia-dos-cukrowa/2026/09/obowiazkowy-test-poziomujacy-z-jezyka-obcego-dla-studentow-1-roku/"
+    }
+  ]
 }
