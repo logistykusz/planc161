@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan C161</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: praktyczna, spokojna tablica studenta logistyki: co, gdzie, kiedy, czy się odbywa.
+   IDEA: tablica odjazdów: zajęcia jako kursy z godziną, peronem (salą) i statusem.
+   PICTURE: wybrany dzień jako duża lista z wiszącymi godzinami i statusem, nad nią pasek dni tygodnia.
+   COLOUR and TYPE: niebieski znaków informacyjnych w pasie nagłówka, biel, czerwień sygnałowa dla odwołań; Barlow Condensed + Barlow.
+   LAYOUT: pas nagłówka, potem dwie kolumny (dzień | zmiany i terminy), na telefonie jedna. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111417);--ink:light-dark(#14181d,#eef1f4);--mut:light-dark(#5b6570,#9aa4ae);
+--line:light-dark(#e2e6eb,#283039);--soft:light-dark(#f3f6fa,#181d23);
+--band:light-dark(#1d4fb8,#16357a);--blue:light-dark(#1d4fb8,#7aa6f5);--red:light-dark(#cf321b,#ff6b55);--redbg:light-dark(#fdecea,#3a1914)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.time,.chip b{font-family:"Barlow Condensed",Barlow,sans-serif}
+a{color:var(--blue)}
+.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px)}
+header.band{background:var(--band);color:#fff;padding-bottom:20px}
+header .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;font-size:15px;opacity:.9}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:14px 0 6px;text-wrap:balance}
+.sub{font-size:17px;opacity:.92}
+.week{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;margin-top:22px}
+.nav{width:44px;height:44px;border-radius:8px;border:1px solid #ffffff55;background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.chip{min-height:58px;border-radius:8px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;cursor:pointer;padding:6px 8px;text-align:left;font:inherit;line-height:1.2}
+.chip b{display:block;font-size:20px}.chip small{font-size:13px;opacity:.85}
+.chip[aria-pressed=true]{background:#fff;color:#14181d;border-color:#fff}
+.chip.x small{text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid #ffcf3f;outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);max-width:1240px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:26px;line-height:1.1;margin:0 0 12px}
+.dayhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--soft);color:var(--blue);white-space:nowrap}
+.tag.r{background:var(--redbg);color:var(--red)}
+.list{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.time{font-size:30px;font-weight:700;line-height:1;white-space:nowrap}.time small{display:block;font:500 14px Barlow,sans-serif;color:var(--mut);margin-top:4px}
+.it h3{margin:0 0 4px;font-size:19px;line-height:1.25;font-weight:600}
+.meta{color:var(--mut);font-size:15px}.meta span{white-space:nowrap}
+.it.off h3,.it.off .time{text-decoration:line-through;text-decoration-color:var(--red);color:var(--mut)}
+.it.now{background:var(--soft);box-shadow:-12px 0 0 var(--soft),12px 0 0 var(--soft)}
+.status{margin-top:6px;font-size:14px;font-weight:600;color:var(--red)}
+.status.b{color:var(--blue)}
+.empty{padding:28px 0;color:var(--mut);font-size:18px}
+.note{margin-top:14px;padding:12px 14px;border-left:4px solid var(--red);background:var(--redbg);font-size:15px;white-space:pre-line}
+aside section{margin-bottom:34px}
+.post{padding:12px 0;border-bottom:1px solid var(--line)}
+.post time{font-size:13px;color:var(--mut)}.post p{margin:4px 0 0;font-size:15px;white-space:pre-line}
+.post a{font-weight:600;text-decoration:none}.new{color:var(--red);font-size:12px;font-weight:700;margin-left:6px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:15px}dt{font-weight:600;white-space:nowrap}dd{margin:0;overflow-wrap:anywhere}.post p,.note{overflow-wrap:anywhere}
+.warn{background:#ffcf3f;color:#14181d;padding:8px 14px;border-radius:6px;margin-top:14px;font-size:15px}
+footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){.list{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+@media(max-width:600px){.it{grid-template-columns:4.4em minmax(0,1fr);gap:10px}.time{font-size:24px}.chip b{font-size:16px}.chip{padding:6px 4px}.chips{gap:4px}.week{gap:4px}.nav{width:30px}}
+@media(max-width:420px){.chip small{font-size:12px;line-height:1.15}.chip b{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="top"><span>Uniwersytet Szczeciński · Logistyka inż. · 1 rok · grupa C161</span><span id="sync">Ładowanie danych…</span></div>
+  <h1 id="title">Plan zajęć C161</h1>
+  <div class="sub" id="sub"></div>
+  <div class="week">
+    <button class="nav" id="prev" aria-label="Poprzedni tydzień">‹</button>
+    <div class="chips" id="chips"></div>
+    <button class="nav" id="next" aria-label="Następny tydzień">›</button>
+  </div>
+  <div id="warn"></div>
+</header>
+<main class="band">
+  <section>
+    <div class="dayhead"><h2 id="dayname">—</h2><span id="daytag"></span></div>
+    <ul class="list" id="list"></ul>
+    <div id="notes"></div>
+  </section>
+  <aside>
+    <section><h2>Zmiany dla C161</h2><div id="zmiany"><p class="meta">Ładowanie…</p></div>
+      <p class="meta">Źródło: <a href="https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/">Zajęcia – Cukrowa (DOS)</a></p></section>
+    <section><h2>Ważne terminy</h2><dl id="terminy"></dl></section>
+    <section><h2>Dziekanat Cukrowa</h2>
+      <dl><dt>Dyżury</dt><dd>wt–pt 10:00–13:00, pon nieczynne</dd>
+      <dt>E-mail</dt><dd>dos.cukrowa@usz.edu.pl (z poczty w domenie usz.edu.pl)</dd>
+      <dt>Prodziekan</dt><dd>dr Tomasz Norek, dyżur wt 11:00–12:30, prodziekan.cukrowa@usz.edu.pl</dd></dl></section>
+    <section><h2>Ogłoszenia dziekanatu</h2><div id="dos"></div></section>
+    <section><h2>Linki</h2><dl>
+      <dt>Plan</dt><dd><a href="https://planyzajec-efz.usz.edu.pl/planGrup?numerGrupy=C161">Plan grupy C161</a></dd>
+      <dt>Tygodnie</dt><dd><a href="https://efz.usz.edu.pl/wp-content/uploads/podzial_tygodni_2026_2027_nowy3.pdf">Podział tygodni 2026/2027 (PDF)</a></dd>
+      <dt>Odwołania</dt><dd><a href="https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/">Lista odwołanych zajęć</a></dd></dl></section>
+  </aside>
+</main>
+<footer class="band">Plan i ogłoszenia pobierane automatycznie ze stron wydziału i DOS. W razie wątpliwości obowiązuje oryginał.</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D=(y,m,d)=>new Date(y,m-1,d);
+const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const addDays=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const monday=d=>addDays(d,-((d.getDay()+6)%7));
+const DNI=['Niedziela','Poniedziałek','Wtorek','Środa','Czwartek','Piątek','Sobota'];
+const MIES=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const fmt=d=>`${d.getDate()} ${MIES[d.getMonth()]}`;
+const dmy=d=>`${String(d.getDate()).padStart(2,'0')}.${String(d.getMonth()+1).padStart(2,'0')}`;
+
+// Podział tygodni 2026/2027 (semestr zimowy), wg wykazu wydziału
+const RANGES=[['n','2026-10-05','2026-10-09'],['n','2026-10-19','2026-10-23'],['n','2026-11-03','2026-11-06'],['n','2026-11-16','2026-11-20'],['n','2026-11-30','2026-12-04'],['n','2026-12-14','2026-12-18'],['n','2027-01-11','2027-01-15'],['n','2027-01-25','2027-01-29'],
+['p','2026-10-02','2026-10-02'],['p','2026-10-12','2026-10-16'],['p','2026-10-26','2026-10-30'],['p','2026-11-09','2026-11-13'],['p','2026-11-23','2026-11-27'],['p','2026-12-07','2026-12-11'],['p','2026-12-21','2026-12-23'],['p','2027-01-18','2027-01-22'],['p','2027-02-01','2027-02-01']];
+const WOLNE={'2026-10-01':'Dzień rektorski','2026-11-02':'Dzień rektorski','2026-11-11':'Narodowe Święto Niepodległości'};
+const ZAMIANA={'2027-01-29':{dzien:3,tydz:'p',opis:'Dzień zamienny: zajęcia jak w środę (tydzień parzysty)'}};
+function parity(d){const k=key(d);if(WOLNE[k])return null;for(const [p,a,b] of RANGES)if(k>=a&&k<=b)return p;return null}
+function offReason(d){const k=key(d),w=d.getDay();if(WOLNE[k])return WOLNE[k];if(w==0||w==6)return 'Weekend';
+ if(k>='2027-02-02'&&k<='2027-02-15')return 'Sesja egzaminacyjna';if(k>='2027-02-22'&&k<='2027-02-28')return 'Sesja poprawkowa';
+ if(k>='2026-12-24'&&k<='2027-01-10')return 'Przerwa świąteczna – brak zajęć wg podziału tygodni';return 'Brak zajęć wg podziału tygodni'}
+const PL=p=>p=='n'?'tydzień nieparzysty':'tydzień parzysty';
+
+const RODZAJ={W:'wykład','ĆW':'ćwiczenia',K:'konwersatorium',LB:'laboratorium'};
+const t2m=t=>{const [h,m]=t.replace('.',':').split(':').map(Number);return h*60+m};
+const m2t=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`;
+const cap=s=>s.charAt(0)+s.slice(1).toLowerCase();
+function datesIn(txt){const out=[];for(const m of txt.matchAll(/(\d{1,2})\.(\d{1,2})(?:\.\s?(\d{4}|\d{2}))?(?!\d)/g)){const d=+m[1],mo=+m[2];if(d<1||d>31||mo<1||mo>12)continue;
+ let y=m[3]?+m[3]:(mo>=9?2026:2027);if(y<100)y+=2000;out.push(key(D(y,mo,d)))}return out}
+const stem=n=>{const s=n.trim().split(/\s+/).pop().toLowerCase();return s.length>5?s.slice(0,-1):s};
+
+let DATA=null,REG=[],DATED=[],EXTRA={},CANCEL={},DAYNOTES={};
+function prep(){
+ const seen={};
+ for(const z of DATA.zajecia){
+  const lines=z.tekst.split('\n');const m=lines[0].match(/^(.*?)\s*\((W|ĆW|K|LB)\)\s*$/);
+  const it={dzien:z.dzien,tydz:z.tydzien,od:t2m(z.od),do:t2m(z.do),tytul:m?cap(m[1]):lines[0],rodzaj:m?RODZAJ[m[2]]:'',kto:z.prowadzacy,sala:z.sala,extra:lines.slice(1).filter(l=>!/^(dr|mgr|prof)/.test(l)||!z.prowadzacy).join(' · ')};
+  const ds=z.prowadzacy?[]:datesIn(z.tekst);
+  if(ds.length){const k=z.tekst+z.dzien+z.tydzien;if(seen[k]){seen[k].do=Math.max(seen[k].do,it.do);continue}it.daty=ds;it.extra=lines.slice(1).join(' · ');seen[k]=it;DATED.push(it)}
+  else REG.push(it);
+ }
+ for(const p of DATA.zmiany){
+  const t=p.tresc;const cut=t.search(/termin|odrob|\bna dzie[ńn]/i);
+  const before=cut>0?t.slice(0,cut):t, after=cut>0?t.slice(cut):'';
+  if(!/odwoła|przełoż|przenies/i.test(t))continue;
+  const cd=datesIn(before), who=[...new Set([...REG].map(r=>r.kto).filter(k=>k&&t.toLowerCase().includes(stem(k))))];
+  for(const k of cd){(DAYNOTES[k]=DAYNOTES[k]||[]).push(p);if(who.length)(CANCEL[k]=CANCEL[k]||[]).push(...who.map(w=>({kto:w,post:p})))}
+  for(const m of after.matchAll(/(\d{1,2}\.\d{1,2}\.\s?\d{4})[^\n]{0,30}?(?:godz\.?|w godz\.?)\s*(\d{1,2}[:.]\d{2})(?:\s*(?:i|oraz)\s*(\d{1,2}[:.]\d{2}))?([^\n]*)/gi)){
+   const k=datesIn(m[1])[0];if(!k)continue;const sala=(m[4].match(/(?:sal[ia]|pok\.?|pokój)\s*([^,\n]+)/i)||[])[1]||'';
+   (DAYNOTES[k]=DAYNOTES[k]||[]).push(p);
+   for(const tm of [m[2],m[3]].filter(Boolean))(EXTRA[k]=EXTRA[k]||[]).push({od:t2m(tm),do:t2m(tm)+90,tytul:'Odrabianie zajęć'+(who[0]?' – '+who[0]:''),rodzaj:'',kto:'',sala:sala.trim(),extra:'',makeup:true,post:p});
+  }
+ }
+}
+function dayItems(d){
+ const k=key(d);let w=d.getDay(),p=parity(d);const z=ZAMIANA[k];if(z){w=z.dzien;p=z.tydz}
+ let items=[];
+ if(p)items=REG.filter(r=>r.dzien==w&&r.tydz==p).map(r=>({...r}));
+ for(const x of DATED)if(x.daty.includes(k))items.push({...x});
+ for(const x of EXTRA[k]||[])if(!items.some(i=>i.od<x.do&&x.od<i.do))items.push({...x});
+ for(const c of CANCEL[k]||[])for(const i of items)if(i.kto==c.kto&&!i.makeup){i.off=true;i.post=c.post}
+ items.sort((a,b)=>a.od-b.od);return {items,p,z}
+}
+
+let sel=null;
+function nextClassDay(from){for(let i=0;i<120;i++){const d=addDays(from,i);const {items}=dayItems(d);
+ const now=new Date();if(items.some(x=>!x.off&&(i>0||x.do>now.getHours()*60+now.getMinutes())))return d}return from}
+function render(){
+ const today=new Date();today.setHours(0,0,0,0);const mon=monday(sel);
+ $('chips').innerHTML=[0,1,2,3,4].map(i=>{const d=addDays(mon,i);const {items}=dayItems(d);const live=items.filter(x=>!x.off).length,off=items.filter(x=>x.off).length;
+  return `<button class="chip${off?' x':''}" aria-pressed="${key(d)==key(sel)}" data-k="${key(d)}"><b>${DNI[d.getDay()].slice(0,3)} ${dmy(d)}${key(d)==key(today)?' ·':''}</b><small>${live?live+' zaj.':'wolne'}${off?' · '+off+' odwoł.':''}</small></button>`}).join('');
+ const wp=[0,1,2,3,4].map(i=>parity(addDays(mon,i))).find(Boolean);
+ $('sub').textContent=`${fmt(mon)} – ${fmt(addDays(mon,4))}${wp?' · '+PL(wp):' · tydzień bez zajęć'}`;
+ const {items,p,z}=dayItems(sel);
+ const rel=Math.round((sel-today)/864e5);
+ $('dayname').textContent=(rel==0?'Dziś, ':rel==1?'Jutro, ':'')+DNI[sel.getDay()].toLowerCase()+' '+fmt(sel);
+ $('daytag').innerHTML=z?`<span class="tag">${esc(z.opis)}</span>`:p?`<span class="tag">${PL(p)}</span>`:'';
+ const nowM=new Date().getHours()*60+new Date().getMinutes(),isToday=rel==0;
+ $('list').innerHTML=items.length?items.map(i=>`<li class="it${i.off?' off':''}${isToday&&!i.off&&nowM>=i.od&&nowM<i.do?' now':''}">
+  <div class="time">${m2t(i.od)}<small>do ${m2t(i.do)}</small></div>
+  <div><h3>${esc(i.tytul)}</h3><div class="meta">${[i.rodzaj,i.kto,i.sala,i.extra].filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join(' · ')}</div>
+  ${i.off?`<div class="status">Odwołane${i.post?' – <a href="'+esc(i.post.link)+'">ogłoszenie</a>':''}</div>`:i.makeup?`<div class="status b">Odrabianie wg ogłoszenia z ${esc(i.post.data.slice(0,10))}</div>`:isToday&&nowM>=i.od&&nowM<i.do?'<div class="status b">Trwa teraz</div>':''}</div></li>`).join(''):`<li class="empty">${esc(offReason(sel))}</li>`;
+ const notes=[...new Set(DAYNOTES[key(sel)]||[])];
+ $('notes').innerHTML=notes.map(n=>`<div class="note"><b>${esc(n.tytul)}</b> (${esc(n.data.slice(0,10))})\n${esc(n.tresc)}</div>`).join('');
+ const title=items.filter(x=>!x.off);
+ $('title').textContent=title.length?`${rel==0?'Dziś':rel==1?'Jutro':DNI[sel.getDay()]}: ${title.length==1?'jedne':title.length} ${title.length==1||(title.length%10>=2&&title.length%10<=4&&(title.length%100<12||title.length%100>14))?'zajęcia':'zajęć'} od ${m2t(title[0].od)}${items.some(x=>x.off)?', są odwołania':''}`:`${rel==0?'Dziś':DNI[sel.getDay()]} bez zajęć`;
+}
+function side(){
+ const now=Date.now();
+ $('zmiany').innerHTML=DATA.zmiany.length?DATA.zmiany.map(p=>`<div class="post"><time>${esc(p.data.slice(0,10).split('-').reverse().join('.'))}</time>${now-new Date(p.data)<7*864e5?'<span class="new">nowe</span>':''}<br><a href="${esc(p.link)}">${esc(p.tytul)}</a><p>${esc(p.tresc)}</p></div>`).join(''):'<p class="meta">Brak ogłoszeń dla C161 w tym semestrze.</p>';
+ $('dos').innerHTML=DATA.dos.slice(0,6).map(p=>`<div class="post"><time>${esc(p.data.slice(0,10).split('-').reverse().join('.'))}</time><br><a href="${esc(p.link)}">${esc(p.tytul)}</a></div>`).join('');
+ const today=key(new Date());
+ const ev=DATED.flatMap(x=>x.daty.map(k=>[k,x.tytul+(x.extra?' · '+x.extra:'')])).filter(([k])=>k>=today);
+ const fixed=[['2027-01-29','Dzień zamienny: zajęcia jak w środę parzystą'],['2027-02-02','Sesja egzaminacyjna (do 15.02.2027)'],['2027-02-22','Sesja poprawkowa (do 28.02.2027)']].filter(([k])=>k>=today);
+ $('terminy').innerHTML=[...ev,...fixed].sort((a,b)=>a[0]<b[0]?-1:1).map(([k,t])=>`<dt>${k.slice(8)}.${k.slice(5,7)}</dt><dd>${esc(t)}</dd>`).join('')||'<dd>Brak nadchodzących terminów</dd>';
+}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const [y,m,d]=b.dataset.k.split('-').map(Number);sel=D(y,m,d);render()});
+$('prev').addEventListener('click',()=>{sel=addDays(monday(sel),-7);render()});
+$('next').addEventListener('click',()=>{sel=addDays(monday(sel),7);render()});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key=='ArrowLeft'){sel=addDays(sel,sel.getDay()==1?-3:-1);render()}if(e.key=='ArrowRight'){sel=addDays(sel,sel.getDay()==5?3:1);render()}});
+
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
+ DATA=j;prep();const t=new Date();t.setHours(0,0,0,0);sel=nextClassDay(t);render();side();
+ const pob=new Date(j.pobrano);$('sync').textContent=`Dane z ${dmy(pob)} ${pob.toTimeString().slice(0,5)} · plan zaktualizowany ${j.aktualizacjaPlanu||'?'}`;
+ if(Date.now()-pob>36*3600e3)$('warn').innerHTML=`<div class="warn">Dane mają ponad 1,5 dnia – sprawdź też oryginalne strony (linki niżej).</div>`;
+}).catch(e=>{console.error(e);$('sync').textContent='Nie udało się wczytać danych ('+e.message+')';$('list').innerHTML='<li class="empty">Brak danych. Otwórz plan na stronie wydziału (linki obok).</li>'});
+setInterval(()=>{if(DATA)render()},60000);
+}
+</script>
+</body>
+</html>
