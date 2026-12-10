@@ -1,18 +1,8 @@
 {
-  "pobrano": "2026-12-10T07:40:20+01:00",
-  "aktualizacjaPlanu": "08.12.2026 13:16",
+  "pobrano": "2026-12-10T15:49:52+01:00",
+  "aktualizacjaPlanu": "10.12.2026 13:35",
   "grupa": "C161",
   "zajecia": [
-    {
-      "dzien": 1,
-      "tydzien": "n",
-      "od": "8.15",
-      "do": "9.45",
-      "tekst": "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
-      "prowadzacy": "",
-      "sala": "",
-      "grupa": ""
-    },
     {
       "dzien": 1,
       "tydzien": "p",
@@ -45,16 +35,6 @@
     },
     {
       "dzien": 1,
-      "tydzien": "n",
-      "od": "10.00",
-      "do": "11.30",
-      "tekst": "Odrabianie zajęć\n16.11.2026\nsala 109\ndr inż. Tomasz Wiśniewski",
-      "prowadzacy": "",
-      "sala": "",
-      "grupa": ""
-    },
-    {
-      "dzien": 1,
       "tydzien": "p",
       "od": "10.00",
       "do": "11.30",
@@ -82,16 +62,6 @@
       "prowadzacy": "dr Malwina Szarek",
       "sala": "s. 523 Cuk.8",
       "grupa": "C161"
-    },
-    {
-      "dzien": 4,
-      "tydzien": "p",
-      "od": "10.00",
-      "do": "11.30",
-      "tekst": "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
-      "prowadzacy": "",
-      "sala": "",
-      "grupa": ""
     },
     {
       "dzien": 1,
@@ -159,16 +129,6 @@
       "od": "12.00",
       "do": "13.30",
       "tekst": "SZKOLENIE Z OBRONY CYWILNEJ\n17.12.2026r.\nmiejsce: Aula WNS ul. Krakowska 71-79, Szczecin",
-      "prowadzacy": "",
-      "sala": "",
-      "grupa": ""
-    },
-    {
-      "dzien": 4,
-      "tydzien": "p",
-      "od": "12.00",
-      "do": "13.30",
-      "tekst": "Zajęcia z dr Natalią Sypion\n10.12.26, godz.10.13.30, sala S0205/0206 na Mic. 64",
       "prowadzacy": "",
       "sala": "",
       "grupa": ""
